@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -62,31 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "shorting_items|199950000|83800000|8dfb2e9f-c22d-41d7-9e58-491e11957507|f2ad94ba-041b-4115-8364-76f444facd6e",
-          ""
-        ],
-        [
-          "shorting_items|200300000|83800000|33671167-c4a2-479c-8f20-bc9cb7b1351a|f2ad94ba-041b-4115-8364-76f444facd6e",
-          ""
-        ],
-        [
-          "shorting_items|200350000|83800000|4ffbae52-aec8-4e5c-8668-7a9ff1e367b2|f2ad94ba-041b-4115-8364-76f444facd6e",
-          ""
-        ],
-        [
-          "shorting_items|200775000|83800000|ce9994d7-166c-4f93-bd40-7b9d6808d8c4|f2ad94ba-041b-4115-8364-76f444facd6e",
-          ""
-        ],
-        [
           "shorting_items|207003553|101446447|36e1c17d-2ad9-4bc5-b526-705461d30498|ae62b83b-9d40-4b8d-ae59-2bdab107e775",
-          ""
-        ],
-        [
-          "shorting_items|207003553|85446447|65b6278d-4a06-4cc1-8c28-556ca186f9a1|97b7fdd2-0d04-4a24-b01e-d5b647e975e1",
-          ""
-        ],
-        [
-          "shorting_items|207003553|87446447|95988856-3cb9-4cd1-b1b0-2d100ad47c28|dd587d1f-4c07-4bf3-9944-8669c97735a0",
           ""
         ],
         [
@@ -95,10 +87,6 @@
         ],
         [
           "shorting_items|207003553|91446447|0a86cede-2c18-4de6-ad29-50ace5754dac|c09d26bb-06be-4b7a-b2f1-a6eb4165c906",
-          ""
-        ],
-        [
-          "shorting_items|207003553|93446447|23ff6992-c071-468e-a597-106d84be0199|64a38759-49bc-403e-8684-fb9f67503b48",
           ""
         ],
         [
@@ -114,14 +102,6 @@
           ""
         ],
         [
-          "shorting_items|207150000|101800000|ae62b83b-9d40-4b8d-ae59-2bdab107e775|e066d7c6-1ae2-4920-9e78-3fdbada07201",
-          ""
-        ],
-        [
-          "shorting_items|207150000|85800000|65b6278d-4a06-4cc1-8c28-556ca186f9a1|7b33dc54-a0a9-460d-b0c5-9a91b61687f1",
-          ""
-        ],
-        [
           "shorting_items|207150000|87800000|052b9e26-5959-4229-b46d-7a907932df16|95988856-3cb9-4cd1-b1b0-2d100ad47c28",
           ""
         ],
@@ -134,27 +114,7 @@
           ""
         ],
         [
-          "shorting_items|207150000|93800000|23ff6992-c071-468e-a597-106d84be0199|6b9bf453-dd7d-4180-a803-1dee88e26518",
-          ""
-        ],
-        [
-          "shorting_items|207150000|95800000|a6ced35b-6e99-48b3-b66d-7a79d44b8359|c2ba5c40-9352-4f23-b01e-5e8a814de909",
-          ""
-        ],
-        [
           "shorting_items|207150000|97800000|661d8b52-8c2c-4b6c-aeb4-9c545e3518f5|b2f48727-3fe1-45fd-80f7-73c740050168",
-          ""
-        ],
-        [
-          "shorting_items|207150000|99800000|65ab982f-1fdf-4a01-9d03-0ef54d14470d|a46b2769-f18f-4ab7-8e94-4d3e3aeb6f66",
-          ""
-        ],
-        [
-          "shorting_items|211150000|101800000|087f484e-79fe-4193-9e6b-39309539dbb0|e066d7c6-1ae2-4920-9e78-3fdbada07201",
-          ""
-        ],
-        [
-          "shorting_items|211150000|83800000|0f40519f-4072-4553-9a3a-21edbd23c8d4|f2ad94ba-041b-4115-8364-76f444facd6e",
           ""
         ],
         [
@@ -166,51 +126,11 @@
           ""
         ],
         [
-          "shorting_items|211150000|89800000|54393eff-a1cf-4e72-b3ee-875706b81e3a|7df2f2d9-96d5-46a5-a1af-9b1a4cd9d300",
-          ""
-        ],
-        [
-          "shorting_items|211150000|91800000|052887c2-275e-4c8e-9aa4-be0f21002a94|25a5f582-4d4b-4c2a-b25f-ed39ee9e46ed",
-          ""
-        ],
-        [
-          "shorting_items|211150000|93800000|3e3dfbc0-10b8-4e3f-a8a8-fe38f452aae7|6b9bf453-dd7d-4180-a803-1dee88e26518",
-          ""
-        ],
-        [
-          "shorting_items|211150000|95800000|b2078989-6519-4ae0-9037-8adec0ff534b|c2ba5c40-9352-4f23-b01e-5e8a814de909",
-          ""
-        ],
-        [
           "shorting_items|211150000|97800000|661d8b52-8c2c-4b6c-aeb4-9c545e3518f5|92caec60-06d7-4310-bbb2-08a24ac476bf",
           ""
         ],
         [
-          "shorting_items|211150000|99800000|4b784ea9-ae3d-41c4-b7c5-926c978d312f|a46b2769-f18f-4ab7-8e94-4d3e3aeb6f66",
-          ""
-        ],
-        [
-          "shorting_items|211296447|100153553|4b784ea9-ae3d-41c4-b7c5-926c978d312f|d22fe41f-0915-4a57-87e4-8d457a73bce8",
-          ""
-        ],
-        [
-          "shorting_items|211296447|84153553|0f40519f-4072-4553-9a3a-21edbd23c8d4|848c9ffa-14ed-49f6-8802-554f56ad8d17",
-          ""
-        ],
-        [
           "shorting_items|211296447|86153553|4629e744-6488-4641-bf27-1e77593f89f6|a3c8512f-57f2-4759-8c4c-8fa1efae3997",
-          ""
-        ],
-        [
-          "shorting_items|211296447|88153553|9c628dd4-0327-4e01-9e44-de0efdba3a29|e6deca14-ef54-4413-9fae-216cff877a6d",
-          ""
-        ],
-        [
-          "shorting_items|211296447|90153553|54393eff-a1cf-4e72-b3ee-875706b81e3a|97ccafc8-6552-4172-8050-168799afdc6c",
-          ""
-        ],
-        [
-          "shorting_items|211296447|92153553|052887c2-275e-4c8e-9aa4-be0f21002a94|e4d10d2c-76c2-422c-8859-940bae7a18fa",
           ""
         ],
         [
@@ -328,6 +248,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -339,6 +260,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -350,6 +272,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -408,7 +331,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1a"
+      "sch_revision": "2a"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -639,6 +562,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -701,7 +625,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/ADG": [
         "RF"
@@ -741,7 +665,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "2026a/gerbers",
+      "plot": "2026b/gerbers",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -754,9 +678,9 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
-    "bom_export_filename": "2026a/${ProjectName}-components.csv",
+    "bom_export_filename": "2026b/${ProjectName}-components.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -900,7 +824,7 @@
         "uuid": "bc7000d0-f3a1-46e5-9892-57f002569dda"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-25,AE1,C1-6,J1-3,JP1,L1,Q1-2,R1-12,TP1-15,U1-4",
     "variants": []
   },
   "sheets": [
